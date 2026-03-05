@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Atelier de Coiffure | Votre Salon</title>
+    <style>
+        /* --- Styles Généraux --- */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #fcfcfc;
+        }
+        h1, h2, h3 {
+            font-weight: 300;
+        }
+
+        /* --- En-tête et Navigation --- */
+        header {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 2rem;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #d4af37; /* Couleur dorée */
+        }
+
+        /* --- Section Accueil (Hero) --- */
+        .hero {
+            /* Image de fond libre de droits (Unsplash) */
+            background: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero-content {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 4rem 3rem;
+            border-radius: 4px;
+            max-width: 600px;
+        }
+        .hero h2 {
+            font-size: 2.8rem;
+            margin: 0 0 1rem 0;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+        .btn {
+            background-color: #d4af37;
+            color: #ffffff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 3px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #b5952f;
+        }
+
+        /* --- Section Prestations --- */
+        .services {
+            padding: 5rem 5%;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+        }
+        .services-grid {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .service-card {
+            background: #ffffff;
+            padding: 2.5rem 2rem;
+            width: 280px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-top: 4px solid #d4af37;
+            border-radius: 5px;
+        }
+        .service-card h3 {
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+        .price {
+            font-size: 1.3rem;
+            color: #d4af37;
+            font-weight: bold;
+            margin-top: 1.5rem;
+            display: block;
+        }
+
+        /* --- Pied de page --- */
+        footer {
+            background-color: #1a1a1a;
+            color: #cccccc;
+            text-align: center;
+            padding: 3rem 5%;
+            line-height: 1.8;
+        }
+        footer h3 {
+            color: #ffffff;
+            margin-bottom: 1rem;
+        }
+
+        /* --- Responsif (Mobiles) --- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav a {
+                margin: 0 1rem;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>L'Atelier</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#prestations">Prestations</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h2>Révélez votre beauté</h2>
+            <p>Un espace dédié à votre bien-être capillaire. Nos experts visagistes sont là pour sublimer votre style.</p>
+            <a href="#contact" class="btn">Prendre Rendez-vous</a>
+        </div>
+    </section>
+
+    <section id="prestations" class="services">
+        <h2>Nos Forfaits</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Coupe Femme</h3>
+                <p>Shampoing, soin, coupe sur mesure et brushing.</p>
+                <span class="price">À partir de 45€</span>
+            </div>
+            <div class="service-card">
+                <h3>Couleur & Balayage</h3>
+                <p>Coloration sans ammoniaque, balayage, ombré hair et patine.</p>
+                <span class="price">À partir de 70€</span>
+            </div>
+            <div class="service-card">
+                <h3>Coupe Homme</h3>
+                <p>Shampoing, coupe ciseaux ou tondeuse, coiffage et taille de barbe.</p>
+                <span class="price">À partir de 25€</span>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3>L'Atelier de Coiffure</h3>
+        <p>123 Avenue des Champs-Élysées, 75008 Paris</p>
+        <p>Téléphone : 01 23 45 67 89</p>
+        <p><strong>Ouvert du Mardi au Samedi, de 9h00 à 19h00</strong></p>
+    </footer>
+
+</body>
+</html>
